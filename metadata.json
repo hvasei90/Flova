@@ -1,0 +1,6 @@
+{
+  "name": "FlowTask",
+  "description": "Bilingual (English & Persian) offline-first PWA for personal task management, time tracking, Jalali & Gregorian planning, analytics, and AI scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
